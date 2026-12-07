@@ -1,2 +1,3 @@
 this is my Socity project initial setup
 this is my Socity project initial setup
+adding resgistration feature 
